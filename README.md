@@ -34,4 +34,4 @@ The skin is free. If you enjoy it, you can [buy me a coffee on Ko-fi](https://ko
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The fonts are under the SIL Open Font License: Varela Round ([round-OFL.txt](round-OFL.txt)) and DSEG by keshikan ([digits-OFL.txt](digits-OFL.txt)).
+MIT, see [LICENSE](LICENSE). The fonts are under the SIL Open Font License: Varela Round and DSEG by keshikan, see [OFL.txt](OFL.txt).
