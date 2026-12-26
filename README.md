@@ -1,6 +1,6 @@
 <h1 align="center">Wee</h1>
 
-<p align="center">A bright, game-console-like grid with a curved bar and a clock, for Skinny Launcher on Android TV and Google TV.</p>
+<p align="center">A bright, game-console-like grid with a curved bar and a clock, for Skinny Launcher on Android TV.</p>
 
 <p align="center">
   <a href="https://hertn.github.io/skinny-launcher-skins/"><img src="https://img.shields.io/badge/skin%20library-download-2ea44f?style=flat&amp;labelColor=15181e" alt="Download from the skin library"></a>
