@@ -10,7 +10,7 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top"><img src="pictures/light.jpg" width="100%" alt="A white screen with a grid of rounded app tiles, and a grey curved bar with a digital clock and two round buttons"><br><b>Light</b></td>
+    <td width="50%" align="center" valign="top"><img src="screenshot.jpg" width="100%" alt="A white screen with twelve rounded app tiles in three rows, and a grey curved bar with a digital clock and two round buttons"><br><b>Light</b></td>
     <td width="50%" align="center" valign="top"><img src="pictures/dark.jpg" width="100%" alt="The same home screen in black"><br><b>Dark</b></td>
   </tr>
 </table>
