@@ -27,14 +27,20 @@ def wee(back, bar, ink, soft, knob, light, glow): return {
   'settingsButton': {'x': 66, 'y': 874, 'size': 168, 'gap': 1452, 'color': soft, 'background': knob, 'selected': {'background': glow},
     'buttons': [{'does': 'settings'}, {'does': 'light', 'image': light}]}}
 w = wee('back.png', 'bar.png', '#5b656c', '#7b868d', '#f7f9fa', 'moon.png', '#a9e6fb'); k = wee('back-dark.png', 'bar-dark.png', '#d5dbdf', '#aeb8be', '#0f1113', 'sun.png', '#17708f')
-write({'name': 'Wee', 'version': '1.0', 'font': 'round.ttf', 'effects': {'smooth': True}, 'animations': {'move': 'instant', 'selected': 'pulse', 'selectedSpeed': .8, 'open': 'zoom'}, **w,
+write({'name': 'Wee', 'version': '1.1', 'font': 'round.ttf', 'effects': {'smooth': True}, 'animations': {'move': 'instant', 'selected': 'pulse', 'selectedSpeed': .8, 'open': 'zoom'}, **w,
   'apps': {'layout': 'grid', 'columns': 4, 'x': X, 'y': Y, 'width': W, 'shape': round(W / H, 4), 'gap': GX, 'rowGap': GY, 'corner': 30, 'overlay': {'image': 'edge.png', 'x': 5, 'y': 5},
            'selected': {'border': '#34beed', 'borderWidth': 9, 'borderGap': 3}, 'name': {'show': 'never'}},
   'menu': {'x': 700, 'y': 190, 'width': 1100, 'rowHeight': 80, 'size': 38, 'color': '#5b656c', 'corner': 30, 'background': '#f1f3f4', 'title': {'x': 120, 'y': 80, 'size': 58, 'color': '#5b656c'},
            'preview': {'x': 120, 'y': 330, 'width': 500, 'corner': 30, 'border': '#34beed', 'borderWidth': 6}, 'selected': {'color': '#14607c', 'background': '#ffffff', 'border': '#34beed', 'borderWidth': 5}},
   'options': {'x': 660, 'y': 280, 'width': 600, 'corner': 36, 'background': '#f7f9fa', 'border': '#34beed', 'borderWidth': 6},
-  'dark': {**k, 'menu': {'color': '#d5dbdf', 'background': '#17191b', 'title': {'color': '#ffffff'}, 'selected': {'color': '#ffffff', 'background': '#2b3034'}}, 'options': {'background': '#222528'}},
+  'dark': {**k, 'menu': {'color': '#d5dbdf', 'background': '#17191b', 'title': {'color': '#ffffff'}, 'selected': {'color': '#ffffff', 'background': '#2b3034'}}, 'options': {'background': '#222528'},
+    'controlCenter': {'background': '#17191b', 'clock': {'color': '#aeb8be'}, 'date': {'color': '#d5dbdf'}, 'buttons': {'color': '#d5dbdf', 'valueColor': '#aeb8be', 'background': '#2b3034', 'selected': {'color': '#ffffff', 'background': '#17708f'}}}},
   'sounds': {'forward': 'forward.wav', 'back': 'back.wav', 'open': 'open.wav'},
+  # the control center: a white card in the middle, with round buttons
+  'controlCenter': {'x': 410, 'y': 70, 'width': 1100, 'corner': 44, 'background': '#f7f9fa', 'border': '#34beed', 'borderWidth': 6, 'dim': .4, 'open': 'fade',
+    'clock': {'x': 494, 'y': 130, 'size': 96, 'color': '#7b868d', 'font': 'digits.ttf'}, 'date': {'x': 1426, 'y': 166, 'size': 40, 'align': 'right', 'color': '#5b656c'},
+    'buttons': {'x': 460, 'y': 282, 'width': 490, 'height': 116, 'gap': 20, 'corner': 58, 'size': 31, 'valueSize': 26, 'color': '#5b656c', 'valueColor': '#7b868d', 'background': '#e3e8ea', 'iconSize': 44, 'iconX': 34, 'textX': 104,
+      'selected': {'color': '#14607c', 'background': '#ffffff', 'border': '#34beed', 'borderWidth': 7}}},
   'credits': {'Creator': 'hertn', 'Icons and sounds': 'hertn', 'Font': 'Joe Prince', 'Clock font': 'keshikan'}})
 
 # --- sounds, all made here ---

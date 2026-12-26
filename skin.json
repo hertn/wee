@@ -1,6 +1,6 @@
 {
   "name": "Wee",
-  "version": "1.0",
+  "version": "1.1",
   "font": "round.ttf",
   "effects": {
     "smooth": true
@@ -190,12 +190,77 @@
     },
     "options": {
       "background": "#222528"
+    },
+    "controlCenter": {
+      "background": "#17191b",
+      "clock": {
+        "color": "#aeb8be"
+      },
+      "date": {
+        "color": "#d5dbdf"
+      },
+      "buttons": {
+        "color": "#d5dbdf",
+        "valueColor": "#aeb8be",
+        "background": "#2b3034",
+        "selected": {
+          "color": "#ffffff",
+          "background": "#17708f"
+        }
+      }
     }
   },
   "sounds": {
     "forward": "forward.wav",
     "back": "back.wav",
     "open": "open.wav"
+  },
+  "controlCenter": {
+    "x": 410,
+    "y": 70,
+    "width": 1100,
+    "corner": 44,
+    "background": "#f7f9fa",
+    "border": "#34beed",
+    "borderWidth": 6,
+    "dim": 0.4,
+    "open": "fade",
+    "clock": {
+      "x": 494,
+      "y": 130,
+      "size": 96,
+      "color": "#7b868d",
+      "font": "digits.ttf"
+    },
+    "date": {
+      "x": 1426,
+      "y": 166,
+      "size": 40,
+      "align": "right",
+      "color": "#5b656c"
+    },
+    "buttons": {
+      "x": 460,
+      "y": 282,
+      "width": 490,
+      "height": 116,
+      "gap": 20,
+      "corner": 58,
+      "size": 31,
+      "valueSize": 26,
+      "color": "#5b656c",
+      "valueColor": "#7b868d",
+      "background": "#e3e8ea",
+      "iconSize": 44,
+      "iconX": 34,
+      "textX": 104,
+      "selected": {
+        "color": "#14607c",
+        "background": "#ffffff",
+        "border": "#34beed",
+        "borderWidth": 7
+      }
+    }
   },
   "credits": {
     "Creator": "hertn",

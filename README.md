@@ -18,6 +18,7 @@
 - Four rounded tiles in a row, three rows at a time, with empty places for apps to come
 - A light and a dark version: the round button on the right switches
 - Bubbly plinks while you browse
+- Its own control center: hold Home (needs Skinny Launcher 1.2)
 
 ## Install
 
