@@ -27,7 +27,7 @@ def wee(back, bar, ink, soft, knob, light, glow): return {
   'settingsButton': {'x': 66, 'y': 874, 'size': 168, 'gap': 1452, 'color': soft, 'background': knob, 'selected': {'background': glow},
     'buttons': [{'does': 'settings'}, {'does': 'light', 'image': light}]}}
 w = wee('back.png', 'bar.png', '#5b656c', '#7b868d', '#f7f9fa', 'moon.png', '#a9e6fb'); k = wee('back-dark.png', 'bar-dark.png', '#d5dbdf', '#aeb8be', '#0f1113', 'sun.png', '#17708f')
-write({'name': 'Swintendo Wee', 'version': '1.0', 'font': 'round.ttf', 'effects': {'smooth': True}, 'animations': {'move': 'instant', 'selected': 'pulse', 'selectedSpeed': .8, 'open': 'zoom'}, **w,
+write({'name': 'Wee', 'version': '1.0', 'font': 'round.ttf', 'effects': {'smooth': True}, 'animations': {'move': 'instant', 'selected': 'pulse', 'selectedSpeed': .8, 'open': 'zoom'}, **w,
   'apps': {'layout': 'grid', 'columns': 4, 'x': X, 'y': Y, 'width': W, 'shape': round(W / H, 4), 'gap': GX, 'rowGap': GY, 'corner': 30, 'overlay': {'image': 'edge.png', 'x': 5, 'y': 5},
            'selected': {'border': '#34beed', 'borderWidth': 9, 'borderGap': 3}, 'name': {'show': 'never'}},
   'menu': {'x': 700, 'y': 190, 'width': 1100, 'rowHeight': 80, 'size': 38, 'color': '#5b656c', 'corner': 30, 'background': '#f1f3f4', 'title': {'x': 120, 'y': 80, 'size': 58, 'color': '#5b656c'},

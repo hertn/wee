@@ -1,4 +1,4 @@
-<h1 align="center">Swintendo Wee</h1>
+<h1 align="center">Wee</h1>
 
 <p align="center">A bright, game-console-like grid with a curved bar and a clock, for Skinny Launcher on Android TV and Google TV.</p>
 
