@@ -13,6 +13,10 @@
     <td width="50%" align="center" valign="top"><img src="screenshot.jpg" width="100%" alt="A white screen with twelve rounded app tiles in three rows, and a grey curved bar with a digital clock and two round buttons"><br><b>Light</b></td>
     <td width="50%" align="center" valign="top"><img src="pictures/dark.jpg" width="100%" alt="The same home screen in black"><br><b>Dark</b></td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="pictures/control-center.jpg" width="100%" alt="A white card in the middle with a digital clock and round grey buttons, Wi-Fi chosen with a light blue outline"><br><b>Control center</b></td>
+    <td width="50%"></td>
+  </tr>
 </table>
 
 - Four rounded tiles in a row, three rows at a time, with empty places for apps to come
